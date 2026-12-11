@@ -1,58 +1,24 @@
 # Hi, I'm Emanuele 👋 (everybody calls me Delmo)
 
-I build Angular interfaces that stay fast when the data gets big. Think large tables with server-side pagination and filters, and state that reacts with Signals and RxJS.
+I build Angular interfaces that stay fast when the data gets big: tables with thousands of rows that sort, filter and page on the server, and state that reacts with Signals and RxJS.
 
-**Frontend Engineer** at IPS S.p.A. in Aprilia, Italy. Based in Latina, **open to remote roles.**
+**Frontend Engineer** at IPS S.p.A., on the product team of an enterprise intelligence platform used in 40 countries. Before that, two years at a web agency, where I built the frontend of a B2B configurator that takes €1M in orders a year. Based in Latina, Italy, **open to remote roles.**
 
-🌐 [emanueledelmonte.it](https://www.emanueledelmonte.it) · 💼 [LinkedIn](https://www.linkedin.com/in/emanueledelmonte/) · ✉️ [info@emanueledelmonte.it](mailto:info@emanueledelmonte.it)
+[emanueledelmonte.it](https://www.emanueledelmonte.it) · [LinkedIn](https://www.linkedin.com/in/emanueledelmonte/) · [info@emanueledelmonte.it](mailto:info@emanueledelmonte.it)
 
----
+### Selected work
 
-### 👨‍💻 What I do
+Most of my code lives in private repositories, so each project links to a case study with the architecture and the choices behind it.
 
-- **Now:** Software Engineer, Frontend Specialist at IPS S.p.A. (2026 – present). I work in the product team of an enterprise intelligence platform used in 40 countries. Lately I've been:
-  - moving more than 20 legacy components to Signals during the upgrade to Angular 22, with facades over the NgRx store
-  - building the in-app help: more than 450 pages in six languages, linked from over 100 fields
+- **ApexFlow** · a CRM dashboard where changing a filter costs exactly one API call, on every table. My Computer Engineering thesis, in Angular, Signals and Spring Boot.
+  <br>[Case study](https://www.emanueledelmonte.it/en/work/apexflow/) · [Live demo](https://dashboard-tesi.vercel.app/welcome) · [Backend code](https://github.com/xdelmo/backend-tesi)
+- **PokèVerba** · a daily Pokémon crossword whose answers never reach the browser. WordPress and React, built with a friend who writes the content.
+  <br>[Case study](https://www.emanueledelmonte.it/en/work/pokeverba/)
+- **Wedding 3D Invite** · a wedding invitation that opens like a real envelope in Three.js, then stops using the GPU.
+  <br>[Case study](https://www.emanueledelmonte.it/en/work/wedding-3d-invite/) · [Live demo](https://wedding-3d-invite-demo-five.vercel.app/)
 
-  I started there as an intern while finishing my degree.
-- **Before:** two years (2022 – 2024) as a Frontend Developer at a web agency. I built CRMs and single-page apps in Angular and Next.js, and custom WordPress plugins for e-commerce sites. The project I'm proudest of is Flexie, a B2B configurator for flexible packaging that prices more than 100 combinations of materials, formats and accessories in real time. Customers have placed €1M in orders through it.
-- **Education:** BSc in Computer Engineering, Università Mercatorum (April 2026). My thesis is ApexFlow, a full-stack CRM dashboard in Angular and Spring Boot.
-- **AI in my day:** Claude Code helps me write and review code, draft tests, learn new APIs and keep docs up to date. I took the Anthropic Academy courses on Claude Code, the Model Context Protocol and AI Fluency, then built an MCP server to see how it works from the inside.
-- ⚡ **Off the keyboard:** I raid hardcore in World of Warcraft, where a boss only goes down if everyone does their job, and I've played the drums for more than ten years.
+### Tools
 
----
+Angular, Signals, RxJS, NgRx, TypeScript, SCSS every day. Spring Boot, PostgreSQL, Vitest and Playwright in production. Claude Code for writing and reviewing code, and an MCP server I built to see how the protocol works.
 
-### 🚀 Featured projects
-
-- **ApexFlow** · *Angular 19, Signals, RxJS, PrimeNG, Spring Boot 3, PostgreSQL*
-  <br>A CRM and analytics dashboard, my Computer Engineering thesis, built during my internship at IPS. One reusable state class keeps page, sort and filters in the URL, so changing a filter fires exactly one API call and every table in the app shares the same logic. The demo has one-click accounts for an admin and a regular user.
-  <br>[🔴 Live demo](https://dashboard-tesi.vercel.app/welcome) · [Frontend code](https://github.com/xdelmo/dashboard-tesi) · [Backend code](https://github.com/xdelmo/backend-tesi)
-
-- **PokèVerba** · *WordPress, PHP, React, Vite*
-  <br>A daily Pokémon crossword I build and run with a friend who writes the content. The app only knows how long each word is and the API checks whole words, so the answers never reach the browser and the Check button can't give letters away. Every clue is composed from PokéAPI facts and rejected if it names the answer.
-  <br>[🧩 Play today's puzzle](https://sbustiamobro.it) · [Code](https://github.com/xdelmo/pokeverba-site)
-
-- **Wedding 3D Invite** · *React, TypeScript, Three.js, Tailwind CSS*
-  <br>Two friends wanted their paper wedding invitation, lace and pearls included, rebuilt for the phone. A Three.js envelope opens at a tap, then eleven slides cover the day, the maps, the dress code and the RSVP. The 3D scene stops rendering once the envelope is open, so reading the invite costs no battery.
-  <br>[💌 Open the demo](https://wedding-3d-invite-demo-five.vercel.app/) · [Code](https://github.com/xdelmo/wedding-3d-invite)
-
-### 🧪 Side quests
-
-- **Telegram bots** · *TypeScript, Python, grammY, SQLite*
-  <br>Three bots I use every day, and they answer only to me. One tracks my car's deadlines, one keeps my Pokémon card binder, one handles my attendance timesheets.
-
-- **MagSafe card holder** · *Python, build123d, 3D printing*
-  <br>Holds one Pokémon card on the back of an iPhone. Modelled entirely in Python code, with automatic checks that the card actually fits.
-  <br>[🔗 Code](https://github.com/xdelmo/magsafe-cardholder)
-
-- **Volkswagen Up storage tray** · *Python, build123d, Bambu Studio*
-  <br>A parametric insert for my car's door armrest. One command takes it from code to a file ready to print.
-  <br>[🔗 Code](https://github.com/xdelmo/volkswagen-up-door-storage-box)
-
----
-
-### 🛠️ Tools
-
-- **Every day:** Angular, Signals, RxJS, NgRx, TypeScript, SCSS, Claude Code
-- **In production:** Spring Boot, Java, PostgreSQL, Docker, Node.js, Vitest, Playwright, ESLint, Git
-- **In side projects:** Next.js, React, Supabase, Tailwind CSS, Flutter, Python, MCP
+Off the keyboard I play the drums, raid in World of Warcraft and made [a Binding of Isaac mod](https://github.com/xdelmo/risacca-mod) for the YouTuber Risacca.
