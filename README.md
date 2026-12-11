@@ -1,4 +1,4 @@
-# Hi, I'm Emanuele 👋 (everybody calls me Delmo)
+# Hi, I’m Emanuele 👋 (everybody calls me Delmo)
 
 I build Angular interfaces that stay fast when the data gets big: tables with thousands of rows that sort, filter and page on the server, and state that reacts with Signals and RxJS.
 
@@ -21,4 +21,4 @@ Most of my code lives in private repositories, so each project links to a case s
 
 Angular, Signals, RxJS, NgRx, TypeScript, SCSS every day. Spring Boot, PostgreSQL, Vitest and Playwright in production. Claude Code for writing and reviewing code, and an MCP server I built to see how the protocol works.
 
-Off the keyboard I play the drums, raid in World of Warcraft and made [a Binding of Isaac mod](https://github.com/xdelmo/risacca-mod) for the YouTuber Risacca.
+Public code beyond ApexFlow: [a Binding of Isaac mod](https://github.com/xdelmo/risacca-mod) for the YouTuber Risacca, with sixteen new items. Off the keyboard I play the drums and raid in World of Warcraft.
